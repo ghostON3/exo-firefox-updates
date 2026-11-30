@@ -1,7 +1,13 @@
 {
   "addons": {
     "exo-smart-tabs@ghost.local": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.5.2",
+          "update_link": "https://raw.githubusercontent.com/ghostON3/exo-firefox-updates/main/xpi/exo-0.5.2.xpi",
+          "update_hash": "sha256:846277a5f1297428265b8a3039623a5beeaa12a1d9ff355df15526d6aecabeee"
+        }
+      ]
     }
   }
 }
