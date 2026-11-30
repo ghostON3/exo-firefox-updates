@@ -31,6 +31,11 @@
           "version": "0.5.7",
           "update_link": "https://raw.githubusercontent.com/ghostON3/exo-firefox-updates/main/xpi/exo-0.5.7.xpi",
           "update_hash": "sha256:906b94555a0033d5460e54ec60cb2a3b26f1ba2497041564289fd427644666c2"
+        },
+        {
+          "version": "0.5.8",
+          "update_link": "https://raw.githubusercontent.com/ghostON3/exo-firefox-updates/main/xpi/exo-0.5.8.xpi",
+          "update_hash": "sha256:58d277f57fb49a89a8b9dd28b8716ed7e1b6fb5c6a7230b081c2e19051e9651f"
         }
       ]
     }
